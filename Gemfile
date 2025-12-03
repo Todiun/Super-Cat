@@ -69,4 +69,4 @@ gem "table_print"
 
 gem "stripe", "~> 17.1"
 
-gem "dotenv-rails", "~> 3.1"
+gem "dotenv-rails", "~> 3.2"
